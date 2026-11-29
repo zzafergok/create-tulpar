@@ -1,0 +1,69 @@
+{
+  "name": "create-tulpar",
+  "version": "0.1.0",
+  "description": "Official CLI scaffolder for the TULPAR ecosystem — create standalone or full-stack Backend (Node, Go, Python, Rust), Web (Next.js), and Mobile (Flutter, Expo) projects.",
+  "author": "Zafer Gok (zzafergok)",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "tulpar",
+    "create-tulpar",
+    "cli",
+    "boilerplate",
+    "scaffolder",
+    "fullstack",
+    "nextjs",
+    "fastify",
+    "rust",
+    "axum",
+    "golang",
+    "fastapi",
+    "flutter",
+    "expo"
+  ],
+  "homepage": "https://github.com/zzafergok/create-tulpar#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zzafergok/create-tulpar.git"
+  },
+  "bugs": {
+    "url": "https://github.com/zzafergok/create-tulpar/issues"
+  },
+  "bin": {
+    "create-tulpar": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsx src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepublishOnly": "npm run typecheck && npm run test && npm run build"
+  },
+  "dependencies": {
+    "@clack/core": "^0.4.2",
+    "@clack/prompts": "^0.10.1",
+    "commander": "^13.1.0",
+    "giget": "^2.0.0",
+    "picocolors": "^1.1.1",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "tsup": "^8.4.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2",
+    "vitest": "^3.1.1"
+  }
+}
